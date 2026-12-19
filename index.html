@@ -19,91 +19,105 @@
 {"@context":"https://schema.org","@type":"Psychologist","name":"Psicóloga Valéria Lima","url":"https://psicovalerialima.com.br/","telephone":"+55 12 99175-0068","description":"Psicoterapia online na Abordagem Centrada na Pessoa para adolescentes, adultos, idosos e casais.","address":{"@type":"PostalAddress","addressLocality":"Pindamonhangaba","addressRegion":"SP","addressCountry":"BR"},"areaServed":"BR","sameAs":["https://www.instagram.com/psi.valerialima/","https://www.google.com/maps/place/?q=place_id:ChIJIe2DnDbxzJQRHKbnOllCJ3k"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--sky:#C5D6EC;--sky2:#E3ECF7;--paper:#F4F4F2;--ink:#0F2540;--ink2:#3B4D66;--muted:#6B7A90;--rose:#F4C6D2;--sun:#F2C14E;--wa:#25D366;--r:28px}
+:root{--paper:#F4EFEA;--paper2:#EBE3DA;--nude:#E2D0BF;--sand:#CBB197;--ink:#5B4732;--ink2:#7A644E;--muted:#9A8672;--terra:#AA6E49;--card:#FBF8F4;--wa:#25D366;--r:26px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Nunito,system-ui,sans-serif;font-weight:300;color:var(--ink);line-height:1.65;background:linear-gradient(180deg,var(--sky2),#fff 40%,var(--paper))}
-h1,h2,h3{font-family:Italiana,serif;font-weight:400;letter-spacing:.5px;margin:0 0 .5em}
-h2{font-size:clamp(2rem,4vw,2.8rem)}h3{font-size:1.6rem}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;font-weight:400;color:var(--ink);line-height:1.7;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-weight:700;margin:0 0 .5em;line-height:1.15}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem)}h3{font-size:1.4rem}
+.script{font-family:Allura,cursive;font-weight:400;color:var(--terra)}
+h2 .script{font-size:1.35em;line-height:.8}
 a{color:var(--ink)}b{font-weight:700}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(15,37,64,.06)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
-.logo{font-family:Italiana,serif;font-size:1.7rem;text-decoration:none;line-height:1}
-.logo small{display:block;font-family:Nunito;font-size:.68rem;letter-spacing:3px;color:var(--muted);margin-top:4px}
-.menu{display:flex;gap:22px;align-items:center}.menu a{text-decoration:none;font-weight:400}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;background:var(--ink);color:#fff!important;text-decoration:none;font-weight:600;border:1px solid var(--ink);box-shadow:0 8px 20px rgba(15,37,64,.18);transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn.ghost{background:#fff;color:var(--ink)!important;box-shadow:none;border-color:rgba(15,37,64,.18)}
-.btn.small{padding:9px 16px;font-size:.9rem}
+.tag{font-size:.7rem;letter-spacing:3px;text-transform:uppercase;font-weight:600;color:var(--ink2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(244,239,234,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(91,71,50,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo .script{font-size:2.3rem;color:var(--ink)}
+.logo small{font-size:.6rem;letter-spacing:3px;color:var(--muted);font-weight:600;margin-top:2px}
+.menu{display:flex;gap:24px;align-items:center}.menu a{text-decoration:none;font-weight:500;font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;background:var(--ink);color:#fff!important;text-decoration:none;font-weight:600;border:1px solid var(--ink);box-shadow:0 10px 22px rgba(91,71,50,.22);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--terra);border-color:var(--terra)}
+.btn.ghost{background:transparent;color:var(--ink)!important;box-shadow:none;border-color:rgba(91,71,50,.3)}
+.btn.ghost:hover{background:var(--nude);border-color:var(--nude)}
+.btn.small{padding:9px 18px;font-size:.88rem}
 .burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--ink)}
-@media(max-width:860px){.menu{display:none;position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.08)}.menu.open{display:flex}.burger{display:block}}
+@media(max-width:860px){.menu{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);flex-direction:column;padding:18px;box-shadow:0 12px 30px rgba(91,71,50,.1)}.menu.open{display:flex}.burger{display:block}}
 section{padding:70px 0}
-.hero{padding-top:50px}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;padding:7px 14px;border-radius:999px;font-size:.9rem;box-shadow:0 4px 14px rgba(15,37,64,.06)}
-.pill i{width:8px;height:8px;border-radius:50%;background:#2E8B57;box-shadow:0 0 0 4px rgba(46,139,87,.15)}
-.eyebrow{margin-top:22px;color:var(--ink2);font-size:1.2rem}
-.hero h1{font-size:clamp(3.6rem,9vw,6.4rem);line-height:1;margin:.1em 0 .25em}
-.lead{font-size:1.15rem;color:var(--ink2);max-width:520px}
+.hero{padding-top:44px;position:relative;overflow:hidden}
+.hero .wm{position:absolute;right:-2%;top:-40px;font-family:Allura,cursive;font-size:clamp(14rem,30vw,24rem);line-height:1;color:var(--ink);opacity:.05;pointer-events:none;user-select:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.hi{font-size:clamp(2rem,4.4vw,3rem);font-weight:800;line-height:1.05;margin:18px 0 0}
+.hi span{font-weight:400}
+.hero h1{font-family:Allura,cursive;font-weight:400;font-size:clamp(5rem,12vw,8.2rem);line-height:.85;margin:-.05em 0 .05em;color:var(--ink)}
+.call{display:flex;align-items:flex-start;gap:14px;font-size:clamp(1.5rem,3vw,2rem);font-weight:400;line-height:1.05}
+.call b{font-weight:800}
+.call .script{font-size:1.7em;line-height:.75;margin-top:.1em}
+.lead{font-size:1.05rem;color:var(--ink2);max-width:520px;margin-top:22px}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 18px}
-.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{background:#fff;border:1px solid rgba(15,37,64,.08);border-radius:999px;padding:5px 13px;font-size:.85rem}
-.art{position:relative;display:flex;justify-content:center;align-items:center;min-height:340px}
-.art .blob{position:absolute;width:320px;height:320px;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:radial-gradient(circle at 35% 35%,#fff,var(--sky) 70%);animation:morph 12s ease-in-out infinite}
-.art svg.cat{position:relative;width:250px;height:auto;filter:drop-shadow(0 14px 22px rgba(15,37,64,.15))}
-.art .psi{position:absolute;top:14px;right:24%;font-size:2.2rem;color:#fff;font-family:serif;text-shadow:0 2px 8px rgba(15,37,64,.2)}
-.art .bfly{position:absolute;font-size:2.1rem;right:12%;top:46%;animation:fly 6s ease-in-out infinite}
-@keyframes morph{50%{border-radius:55% 45% 40% 60%/45% 55% 45% 55%}}
-@keyframes fly{50%{transform:translate(-14px,-18px) rotate(-8deg)}}
-.cat .tail{transform-origin:150px 196px;animation:tail 3.2s ease-in-out infinite}
-.cat .eyes{transform-origin:center 128px;animation:blink 5s infinite}
-@keyframes tail{50%{transform:rotate(-12deg)}}
-@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.art{min-height:280px;order:-1}.art .blob{width:250px;height:250px}.art svg.cat{width:200px}}
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.how .s{display:flex;gap:14px;background:#fff;border-radius:22px;padding:20px;box-shadow:0 10px 30px rgba(15,37,64,.06)}
-.how .ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--sky2);display:grid;place-items:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{background:var(--nude);border-radius:999px;padding:5px 14px;font-size:.8rem;font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--card);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:500;box-shadow:0 4px 14px rgba(91,71,50,.08)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#6E8B4E;box-shadow:0 0 0 4px rgba(110,139,78,.18)}
+/* moldura de selo, como no Canva */
+.stamp{--r:7px;padding:calc(2.6*var(--r));background:var(--nude);
+-webkit-mask:radial-gradient(var(--r),#0000 97%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r));
+mask:radial-gradient(var(--r),#0000 97%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r))}
+.art{position:relative;display:flex;justify-content:center}
+.art .stamp{width:min(400px,100%);transform:rotate(2deg);filter:drop-shadow(0 18px 28px rgba(91,71,50,.18))}
+.art img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:52% 40%}
+.art .note{position:absolute;left:-4%;bottom:8%;background:var(--card);padding:10px 16px 12px;border-radius:14px;box-shadow:0 10px 24px rgba(91,71,50,.16);transform:rotate(-4deg);line-height:1.1}
+.art .note .script{font-size:1.9rem;display:block}
+.art .note small{font-size:.62rem;letter-spacing:2px;font-weight:600;color:var(--muted)}
+.arrow{width:70px;flex:none;stroke:var(--terra);fill:none;stroke-width:2;stroke-linecap:round}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.art{order:-1}.art .stamp{width:min(250px,72%)}.art .note{left:4%;bottom:-18px}.art .note .script{font-size:1.5rem}.call{font-size:1.25rem;gap:8px}.arrow{width:42px}.pill{font-size:.75rem}}
+.ticker{overflow:hidden;background:var(--ink);color:var(--paper);padding:12px 0;white-space:nowrap}
+.ticker div{display:inline-block;animation:tk 40s linear infinite;font-size:.78rem;letter-spacing:3px;text-transform:uppercase;font-weight:500}
+.ticker em{font-family:Allura,cursive;font-style:normal;font-size:1.6rem;letter-spacing:0;text-transform:none;color:var(--nude);margin:0 18px;vertical-align:-4px}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.how .s{display:flex;gap:14px;background:var(--card);border-radius:22px;padding:20px;box-shadow:0 10px 30px rgba(91,71,50,.07)}
+.how .ic{flex:none;width:44px;height:44px;border-radius:14px;background:var(--nude);display:grid;place-items:center}
 .how svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:1.7}
-.how span{display:block;font-size:.92rem;color:var(--muted)}
+.how b{font-weight:700}
+.how span{display:block;font-size:.88rem;color:var(--muted)}
 @media(max-width:760px){.how{grid-template-columns:1fr}}
-.card{background:#fff;border-radius:var(--r);padding:clamp(24px,4vw,46px);box-shadow:0 16px 40px rgba(15,37,64,.07)}
-.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(24px,4vw,48px);box-shadow:0 16px 40px rgba(91,71,50,.08)}
+.two{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
 @media(max-width:820px){.two{grid-template-columns:1fr}}
-.badge{aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,var(--sky2),var(--rose));display:grid;place-items:center;text-align:center;padding:30px;font-family:Italiana,serif;font-size:1.6rem;color:var(--ink)}
-.badge small{display:block;font-family:Nunito;font-size:.85rem;color:var(--ink2);margin-top:8px}
+.badge{transform:rotate(-2deg)}
+.badge .in{aspect-ratio:1;background:var(--paper);display:grid;place-items:center;text-align:center;padding:24px}
+.badge .big{font-family:Allura,cursive;font-size:clamp(6rem,14vw,9rem);line-height:.7;color:var(--ink)}
+.badge .in small{display:block;margin-top:18px}
+.badge .in .script{font-size:2rem;display:block;margin-top:6px}
 .facts{display:grid;gap:8px;margin:16px 0}
-.fact{background:var(--paper);border-radius:14px;padding:10px 14px;font-size:.95rem}
-.quote{font-family:Italiana,serif;font-size:1.35rem;color:var(--ink2);border-left:3px solid var(--rose);padding-left:16px}
+.fact{background:var(--paper);border-left:3px solid var(--sand);border-radius:12px;padding:10px 14px;font-size:.92rem}
+.quote{font-family:Allura,cursive;font-size:2rem;line-height:1.2;color:var(--terra);margin:18px 0 0}
 .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:22px}
-.step{background:var(--paper);border-radius:20px;padding:20px}.step b{display:block;margin-bottom:6px}
-.step .n{width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:10px}
+.step{background:var(--paper);border-radius:20px;padding:22px;font-size:.95rem}.step b{display:block;margin-bottom:6px}
+.step .n{font-family:Allura,cursive;font-size:3rem;line-height:.8;color:var(--terra);margin-bottom:8px}
 @media(max-width:700px){.steps{grid-template-columns:1fr}}
-.list{columns:2;padding-left:18px}.list li{margin:4px 0;break-inside:avoid}
+.list{columns:2;padding-left:18px}.list li{margin:4px 0;break-inside:avoid}.list li::marker{color:var(--terra)}
 @media(max-width:700px){.list{columns:1}}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 @media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
-.map{width:100%;height:240px;border:0;border-radius:18px;margin-top:10px}
-footer{padding:40px 0 90px;text-align:center;color:var(--muted);font-size:.92rem}
+.map{width:100%;height:240px;border:0;border-radius:18px;margin-top:10px;filter:sepia(.35) saturate(.8)}
+footer{padding:40px 0 90px;text-align:center;color:var(--muted);font-size:.88rem}
+footer .script{font-size:2.6rem;color:var(--ink);display:block;line-height:1}
+.lg{display:inline-block;flex:none;border-radius:50%;background:#fff url(/img/WhatsApp%20Image%202026-12-19%20at%2015.24.23.jpeg) 50% 61%/104% auto no-repeat}
+footer .lg{width:64px;height:64px;margin-bottom:8px;box-shadow:0 4px 12px rgba(91,71,50,.12)}
 .wa{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:flex-end;gap:6px;text-decoration:none}
-.wa .bubble{background:#fff;color:var(--ink);padding:7px 13px;border-radius:14px;font-size:.88rem;box-shadow:0 6px 18px rgba(0,0,0,.1);margin-bottom:12px}
+.wa .bubble{background:var(--card);color:var(--ink);padding:7px 13px;border-radius:14px;font-size:.84rem;font-weight:500;box-shadow:0 6px 18px rgba(91,71,50,.14);margin-bottom:12px}
 .wa .ball{position:relative;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4)}
 .wa .ball svg{width:32px;height:32px;fill:#fff}
 .wa .peek{position:absolute;top:-26px;left:5px;width:50px}
-
-.lg{display:inline-block;flex:none;border-radius:50%;background:#fff url(/img/WhatsApp%20Image%202026-12-19%20at%2015.24.23.jpeg) 50% 61%/104% auto no-repeat}
-.logo{display:flex;align-items:center;gap:10px}
-.logo .lg{width:48px;height:48px;box-shadow:0 2px 8px rgba(15,37,64,.12)}
-.art .foto{position:relative;width:300px;height:300px;object-fit:cover;object-position:50% 28%;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;border:6px solid #fff;box-shadow:0 18px 36px rgba(15,37,64,.18);animation:morph 12s ease-in-out infinite}
-.art .selo{position:absolute;left:8%;bottom:4px;width:104px;height:104px;border:4px solid #fff;box-shadow:0 8px 20px rgba(15,37,64,.15)}
-@media(max-width:860px){.art .foto{width:240px;height:240px}.art .selo{width:84px;height:84px;left:12%}}
-.badge.logo-badge{background:#fff url(/img/WhatsApp%20Image%202026-12-19%20at%2015.24.23.jpeg) 50% 61%/104% auto no-repeat;padding:0;box-shadow:0 10px 30px rgba(15,37,64,.08);font-size:0}
-footer .lg{width:70px;height:70px;margin-bottom:8px}
 </style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3SLFLZS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header><div class="wrap nav">
-  <a class="logo" href="/"><span class="lg" role="img" aria-label="Logo Valéria Santos de Lima"></span><span>Valéria Lima<small>PSICÓLOGA</small></span></a>
+  <a class="logo" href="/" aria-label="Valéria Lima, psicóloga"><span class="script">Valéria Lima</span><small>PSICÓLOGA CLÍNICA</small></a>
   <nav class="menu" id="menu">
     <a href="#sobre">Sobre mim</a><a href="#abordagem">Abordagem</a><a href="#atendimento">Atendimento</a><a href="#contato">Contato</a>
     <a class="btn small" href="/agendar/">Agendar horário</a>
@@ -112,18 +126,21 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
 </div></header>
 
 <main>
-  <section class="hero"><div class="wrap hero-grid">
+  <section class="hero"><span class="wm" aria-hidden="true">Psi</span><div class="wrap hero-grid">
     <div>
       <div class="pill"><i></i>Agenda online aberta · atendimento por vídeo</div>
-      <div class="eyebrow">Psicóloga</div>
-      <h1>Valéria<br>Lima</h1>
+      <p class="hi">Oi, <span>eu sou a</span></p>
+      <h1>Valéria</h1>
+      <div class="call"><div><span>mas pode</span><br><b>me chamar</b><br><span>de</span></div>
+        <svg class="arrow" viewBox="0 0 70 40" aria-hidden="true"><path d="M4 8c18 0 38 6 54 24M50 32l8 1-1-9"/></svg>
+        <span class="script">Psi, psico,<br>Va...</span></div>
       <p class="lead">Um espaço seguro para você se escutar, compreender suas emoções e caminhar no seu tempo — com acolhimento e sem julgamentos.</p>
       <div class="ctas"><a class="btn" href="/agendar/">Agendar horário</a><a class="btn ghost" href="https://wa.me/5512991750068" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
       <div class="chips"><span>Abordagem Centrada na Pessoa</span><span>Atendimento online</span><span>CRP 06/159971</span></div>
     </div>
     <div class="art">
-      <div class="blob"></div><span class="bfly">🦋</span>
-      <img class="foto" src="/img/WhatsApp%20Image%202026-12-19%20at%2015.24.23%201.jpeg" alt="Psicóloga Valéria Lima" width="300" height="300"><span class="lg selo"></span>
+      <div class="stamp"><img src="/img/WhatsApp%20Image%202026-12-19%20at%2015.24.23%201.jpeg" alt="Psicóloga Valéria Lima" width="400" height="500"></div>
+      <div class="note"><small>VALÉRIA LIMA | PSICÓLOGA CLÍNICA</small><span class="script">terapia online</span></div>
     </div>
   </div>
   <div class="wrap"><div class="how">
@@ -133,10 +150,12 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
   </div></div>
   </section>
 
+  <div class="ticker" aria-hidden="true"><div>o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> o que você precisa saber sobre mim <em>Psi</em> </div></div>
+
   <section id="sobre"><div class="wrap"><div class="card two">
-    <div class="badge logo-badge" role="img" aria-label="Valéria Santos de Lima · Psicóloga Clínica · Adulto e Adolescente"></div>
+    <div class="badge stamp"><div class="in"><div><span class="big">Psi</span><small class="tag">Valéria Lima · CRP 06/159971</small><span class="script">adultos e adolescentes</span></div></div></div>
     <div>
-      <h2>Sobre mim</h2>
+      <h2>Sobre <span class="script">mim</span></h2>
       <p>Formada em Psicologia pela <b>UNITAU</b> desde 2019 e pós-graduada em <b>Psicologia Clínica na Abordagem Centrada na Pessoa</b> pelo GFH. Realizo atendimentos psicoterápicos a <b>adolescentes, adultos, idosos e casais</b>.</p>
       <div class="facts">
         <div class="fact">Nascida em Pindamonhangaba-SP, em 1996</div>
@@ -148,18 +167,18 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
   </div></div></section>
 
   <section id="abordagem"><div class="wrap"><div class="card">
-    <h2>Abordagem Humanista</h2>
+    <h2>Abordagem <span class="script">Humanista</span></h2>
     <p style="max-width:780px">Na <b>Abordagem Centrada na Pessoa (ACP)</b>, criada por Carl Rogers, o processo terapêutico é construído a partir da relação, com base na <b>escuta genuína, empatia e aceitação incondicional</b>. Cada pessoa trilha um caminho único, mas, em geral, podemos resumi-lo nestas etapas:</p>
     <div class="steps">
-      <div class="step"><div class="n">1</div><b>Acolhimento e criação de um espaço seguro</b>No começo da terapia, construímos juntos um espaço seguro. É o momento de criar vínculo, onde você pode falar sobre o que está sentindo, sem pressa e sem julgamentos.</div>
-      <div class="step"><div class="n">2</div><b>Escuta empática e foco na SUA experiência</b>Com o vínculo fortalecido, você começa a olhar mais profundamente para suas experiências, sentimentos e vivências — respeitando seus limites e o seu ritmo.</div>
-      <div class="step"><div class="n">3</div><b>Conscientização</b>À medida que o processo avança, suas percepções se ampliam: você reconhece com mais clareza suas emoções, necessidades, conflitos e padrões — e isso abre espaço para transformação.</div>
-      <div class="step"><div class="n">4</div><b>Autenticidade</b>Com mais consciência de quem você é e do que sente, nasce a possibilidade de viver de forma mais autêntica, com decisões coerentes com seus valores e desejos.</div>
+      <div class="step"><div class="n">01</div><b>Acolhimento e criação de um espaço seguro</b>No começo da terapia, construímos juntos um espaço seguro. É o momento de criar vínculo, onde você pode falar sobre o que está sentindo, sem pressa e sem julgamentos.</div>
+      <div class="step"><div class="n">02</div><b>Escuta empática e foco na SUA experiência</b>Com o vínculo fortalecido, você começa a olhar mais profundamente para suas experiências, sentimentos e vivências — respeitando seus limites e o seu ritmo.</div>
+      <div class="step"><div class="n">03</div><b>Conscientização</b>À medida que o processo avança, suas percepções se ampliam: você reconhece com mais clareza suas emoções, necessidades, conflitos e padrões — e isso abre espaço para transformação.</div>
+      <div class="step"><div class="n">04</div><b>Autenticidade</b>Com mais consciência de quem você é e do que sente, nasce a possibilidade de viver de forma mais autêntica, com decisões coerentes com seus valores e desejos.</div>
     </div>
   </div></div></section>
 
   <section id="atendimento"><div class="wrap"><div class="card">
-    <h2>Atendimento</h2>
+    <h2><span class="script">Atendimento</span></h2>
     <p>Estou aqui para oferecer suporte em diversas áreas, como:</p>
     <ul class="list">
       <li>Cuidar da saúde emocional e mental</li><li>Desenvolver ou melhorar o autoconhecimento</li>
@@ -174,7 +193,7 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
 
   <section id="contato"><div class="wrap"><div class="contact-grid">
     <div class="card">
-      <h2>Alguma dúvida?</h2>
+      <h2>Alguma <span class="script">dúvida?</span></h2>
       <p>Estou à disposição para lhe esclarecer!</p>
       <p class="quote">Lembre-se: cada etapa acontece no seu tempo. E eu estarei aqui, ao seu lado, para caminhar junto com você.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
@@ -194,7 +213,7 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
 
 <footer><div class="wrap">
   <span class="lg"></span>
-  <div style="font-family:Italiana,serif;font-size:1.6rem;color:var(--ink)">Valéria Lima</div>
+  <span class="script">Valéria Lima</span>
   Psicóloga CRP 06/159971 · Abordagem Centrada na Pessoa<br>
   <small>© <span id="y">2026</span> · psicovalerialima.com.br · <a href="/painel/" style="color:inherit">Área da psicóloga</a></small>
 </div></footer>
@@ -202,7 +221,7 @@ footer .lg{width:70px;height:70px;margin-bottom:8px}
 <a class="wa" href="https://wa.me/5512991750068" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <span class="bubble">Fale comigo 💬</span>
   <span class="ball">
-    <svg class="peek" viewBox="0 0 84 40" aria-hidden="true" style="fill:none"><path d="M10 40 8 6l22 14M74 40l2-34-22 14" fill="#fff" stroke="#0F2540" stroke-width="3.5" stroke-linejoin="round"/><path d="M6 40c4-20 20-26 36-26s32 6 36 26" fill="#fff" stroke="#0F2540" stroke-width="3.5"/><circle cx="30" cy="31" r="3.5" fill="#0F2540"/><circle cx="54" cy="31" r="3.5" fill="#0F2540"/><path d="M15 12l3 9 8-4M69 12l-3 9-8-4" fill="#F4C6D2"/></svg>
+    <svg class="peek" viewBox="0 0 84 40" aria-hidden="true" style="fill:none"><path d="M10 40 8 6l22 14M74 40l2-34-22 14" fill="#fff" stroke="#5B4732" stroke-width="3.5" stroke-linejoin="round"/><path d="M6 40c4-20 20-26 36-26s32 6 36 26" fill="#fff" stroke="#5B4732" stroke-width="3.5"/><circle cx="30" cy="31" r="3.5" fill="#5B4732"/><circle cx="54" cy="31" r="3.5" fill="#5B4732"/><path d="M15 12l3 9 8-4M69 12l-3 9-8-4" fill="#E2D0BF"/></svg>
     <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>
   </span>
 </a>
